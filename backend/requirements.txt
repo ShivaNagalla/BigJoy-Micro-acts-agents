@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+websockets
+pydantic
+crewai
+crewai-tools[mcp]
+fastmcp
+python-multipart==0.0.6
